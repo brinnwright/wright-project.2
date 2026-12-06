@@ -1,0 +1,311 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #F8F5EF;
+    color: #35483B;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 52px;
+    margin: 0 0 20px;
+}
+
+h2 {
+    font-size: 36px;
+    margin: 0 0 20px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Navigation */
+
+header {
+    background: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 130px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+
+button, .button {
+    display: inline-block;
+    background: #35483B;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+button:hover, .button:hover {
+    background: #526B56;
+}
+
+.eyebrow {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* Main Layout */
+
+.two-column {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 60px;
+    padding: 70px 8%;
+}
+
+.two-column > img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.benefits, .page-title, .signup {
+    background: #E7ECE3;
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.three-column {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.callout {
+    background: #E8D7C5;
+    text-align: center;
+    padding: 50px 8%;
+}
+
+/* Form */
+
+form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    background: white;
+    border: 1px solid #A7B8A1;
+    border-radius: 3px;
+    font: inherit;
+    color: #35483B;
+}
+
+form button {
+    width: 100%;
+    margin-top: 24px;
+}
+
+/* Product Page */
+
+.product {
+    align-items: start;
+}
+
+.product h1 {
+    font-size: 42px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#main-image {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.thumbnails {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.thumbnails button {
+    padding: 0;
+    background: transparent;
+}
+
+.thumbnails img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+#quantity {
+    width: 100px;
+}
+
+.cart-button {
+    width: 100%;
+    margin-top: 24px;
+}
+
+/* Product Tabs */
+
+.product-info, .faq {
+    margin: 0 8% 50px;
+}
+
+.tabs {
+    display: flex;
+}
+
+.tab {
+    flex: 1;
+    background: #E7ECE3;
+    color: #35483B;
+    padding: 14px 8px;
+    border-radius: 0;
+}
+
+.tab.active, .tab:hover {
+    background: #35483B;
+    color: white;
+}
+
+.tab-content {
+    background: white;
+    padding: 25px;
+    border: 1px solid #A7B8A1;
+}
+
+/* FAQ Accordion */
+
+details {
+    background: white;
+    border: 1px solid #A7B8A1;
+    margin-bottom: 12px;
+    padding: 16px;
+}
+
+summary {
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    background: #35483B;
+    color: #F8F5EF;
+    padding: 30px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+footer p {
+    font-size: 13px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 16px;
+        font-size: 14px;
+        justify-content: center;
+    }
+
+    h1, .product h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .two-column, .three-column {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .two-column {
+        padding: 32px 20px;
+    }
+
+    .mission > div {
+        order: -1;
+    }
+
+    .benefits, .page-title, .signup, .callout {
+        padding: 32px 20px;
+    }
+
+    .product-info, .faq {
+        margin: 0 20px 32px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}

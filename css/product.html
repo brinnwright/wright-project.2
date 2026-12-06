@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malloy Skincare | Moisturizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img class="logo" src="images/logo.png" alt="Malloy Skincare">
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="#purchase">Cart</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="two-column product">
+
+        <div class="gallery">
+
+            <img id="main-image" src="images/moisturizer.jpg"
+                 alt="Malloy facial moisturizer">
+
+            <div class="thumbnails">
+
+                <button type="button"
+                        onclick="changeImage('images/moisturizer.jpg', 'Malloy moisturizer jar')">
+                    <img src="images/moisturizer.jpg"
+                         alt="View moisturizer jar">
+                </button>
+
+                <button type="button"
+                        onclick="changeImage('images/texture.jpg', 'Moisturizer cream texture')">
+                    <img src="images/texture.jpg"
+                         alt="View cream texture">
+                </button>
+
+                <button type="button"
+                        onclick="changeImage('images/product-detail.jpg', 'Malloy product detail')">
+                    <img src="images/product-detail.jpg"
+                         alt="View product detail">
+                </button>
+
+            </div>
+        </div>
+
+        <div id="purchase">
+
+            <p class="eyebrow">MALLOY SKINCARE</p>
+
+            <h1>Everyday Hydrating Facial Moisturizer</h1>
+
+            <p class="price" id="price">$28.00</p>
+
+            <p>Meet your new everyday skincare essential.
+            Our lightweight facial moisturizer is designed
+            to provide gentle hydration, leaving your skin
+            feeling soft, smooth, and refreshed.</p>
+
+            <label for="size">Size</label>
+
+            <select id="size" onchange="updatePrice()">
+                <option value="28">2 oz / 60 mL</option>
+                <option value="42">4 oz / 120 mL</option>
+            </select>
+
+            <label for="quantity">Quantity</label>
+
+            <input type="number" id="quantity"
+                   value="1" min="1" max="10">
+
+            <button type="button" class="cart-button"
+                    onclick="addToCart()">
+                Add to Cart
+            </button>
+
+            <p id="cart-message" role="status"></p>
+
+        </div>
+    </section>
+
+    <section class="product-info">
+
+        <div class="tabs">
+            <button class="tab active"
+                    onclick="openTab('details', this)">
+                Details
+            </button>
+
+            <button class="tab"
+                    onclick="openTab('benefits', this)">
+                Benefits
+            </button>
+
+            <button class="tab"
+                    onclick="openTab('ingredients', this)">
+                Ingredients
+            </button>
+        </div>
+
+        <div id="details" class="tab-content">
+            <h3>Product Details</h3>
+
+            <p>A lightweight daily moisturizer designed to
+            keep your skincare routine simple.</p>
+
+            <p>Apply a small amount to clean skin and gently
+            massage into your face and neck. Use morning
+            and night as part of your daily routine.</p>
+        </div>
+
+        <div id="benefits" class="tab-content" hidden>
+            <h3>Product Benefits</h3>
+
+            <ul>
+                <li>Helps skin feel soft and hydrated.</li>
+                <li>Lightweight texture for everyday use.</li>
+                <li>Leaves skin feeling smooth and refreshed.</li>
+                <li>Simple morning and evening application.</li>
+            </ul>
+        </div>
+
+        <div id="ingredients" class="tab-content" hidden>
+            <h3>Ingredients</h3>
+
+            <p>At Malloy, we believe in keeping skincare simple
+            and choosing ingredients thoughtfully.</p>
+
+            <p>Our moisturizer concept focuses on hydration,
+            comfort, and everyday care. A complete ingredient
+            list will be available when the formula is finalized.</p>
+        </div>
+
+    </section>
+
+    <section class="faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>What skin types is this for?</summary>
+
+            <p>Malloy's moisturizer is designed as an everyday
+            skincare essential. Suitability depends on the
+            final formula and your skin's individual needs.</p>
+        </details>
+
+        <details>
+            <summary>How often should I use it?</summary>
+
+            <p>Apply in the morning and evening after
+            cleansing your face.</p>
+        </details>
+
+        <details>
+            <summary>Is it non-comedogenic?</summary>
+
+            <p>The final formula has not yet been tested
+            for non-comedogenic claims.</p>
+        </details>
+
+    </section>
+
+</main>
+
+<footer>
+    <div>
+        <h3>Malloy Skincare</h3>
+        <p>Simple skincare. Natural confidence.</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+    </nav>
+
+    <p>&copy; 2026 Malloy Skincare</p>
+</footer>
+
+</body>
+</html>
