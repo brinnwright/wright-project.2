@@ -3,7 +3,7 @@ function changeImage(image, description) {
     document.getElementById("main-image").alt = description;
 }
 
-// Update the price when a size is selected
+
 
 function updatePrice() {
     let size = document.getElementById("size").value;
@@ -12,7 +12,7 @@ function updatePrice() {
         "$" + Number(size).toFixed(2);
 }
 
-// Add to Cart button
+
 
 function addToCart() {
     let quantity = document.getElementById("quantity");
@@ -29,7 +29,8 @@ function addToCart() {
         total.toFixed(2);
 }
 
-// Product information tabs
+
+
 
 function openTab(tabName, button) {
     let content = document.querySelectorAll(".tab-content");
@@ -47,12 +48,14 @@ function openTab(tabName, button) {
     button.classList.add("active");
 }
 
-// Email signup form
+
+
 
 let form = document.getElementById("signup-form");
 
 if (form) {
     form.addEventListener("submit", function(event) {
+
         event.preventDefault();
 
         document.getElementById("form-message").textContent =
