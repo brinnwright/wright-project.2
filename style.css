@@ -4,8 +4,8 @@
 
 body {
     margin: 0;
-    background: #F8F5EF;
-    color: #35483B;
+    background: #F6F1E7;
+    color: #3D3B36;
     font-family: Arial, sans-serif;
     font-size: 16px;
     line-height: 1.6;
@@ -41,18 +41,20 @@ a {
     text-decoration: none;
 }
 
-/* Navigation */
+/* Navigation and Logo */
 
 header {
-    background: white;
+    background: #F6F1E7;
     padding: 20px 6%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid #A3A598;
 }
 
 .logo {
-    width: 130px;
+    width: 180px;
+    height: auto;
 }
 
 nav {
@@ -69,8 +71,8 @@ nav a:hover {
 
 button, .button {
     display: inline-block;
-    background: #35483B;
-    color: white;
+    background: #3D3B36;
+    color: #F6F1E7;
     border: none;
     padding: 14px 28px;
     font-family: Arial, sans-serif;
@@ -80,32 +82,38 @@ button, .button {
 }
 
 button:hover, .button:hover {
-    background: #526B56;
+    background: #626454;
 }
 
 .eyebrow {
-    font-size: 13px;
+    font-size: 12px;
     letter-spacing: 2px;
+    color: #626454;
 }
 
-/* Main Layout */
+/* Home and About Layout */
 
 .two-column {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
     gap: 60px;
-    padding: 70px 8%;
+    padding: 60px 8%;
 }
 
 .two-column > img {
     width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+}
+
+.hero {
+    background: #F6F1E7;
 }
 
 .benefits, .page-title, .signup {
-    background: #E7ECE3;
+    background: #E0CFC7;
     text-align: center;
     padding: 50px 8%;
 }
@@ -117,12 +125,12 @@ button:hover, .button:hover {
 }
 
 .callout {
-    background: #E8D7C5;
+    background: #A3A598;
     text-align: center;
     padding: 50px 8%;
 }
 
-/* Form */
+/* About Page Form */
 
 form {
     max-width: 500px;
@@ -141,10 +149,10 @@ input, select {
     width: 100%;
     padding: 13px;
     background: white;
-    border: 1px solid #A7B8A1;
+    border: 1px solid #A3A598;
     border-radius: 3px;
     font: inherit;
-    color: #35483B;
+    color: #3D3B36;
 }
 
 form button {
@@ -169,8 +177,8 @@ form button {
 
 #main-image {
     width: 100%;
-    aspect-ratio: 1;
-    object-fit: cover;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
 }
 
 .thumbnails {
@@ -187,8 +195,12 @@ form button {
 
 .thumbnails img {
     width: 100%;
-    aspect-ratio: 1;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
+}
+
+.thumbnails button:hover {
+    opacity: 0.7;
 }
 
 #quantity {
@@ -200,7 +212,7 @@ form button {
     margin-top: 24px;
 }
 
-/* Product Tabs */
+/* Product Information Tabs */
 
 .product-info, .faq {
     margin: 0 8% 50px;
@@ -212,28 +224,28 @@ form button {
 
 .tab {
     flex: 1;
-    background: #E7ECE3;
-    color: #35483B;
+    background: #E0CFC7;
+    color: #3D3B36;
     padding: 14px 8px;
     border-radius: 0;
 }
 
 .tab.active, .tab:hover {
-    background: #35483B;
+    background: #626454;
     color: white;
 }
 
 .tab-content {
     background: white;
     padding: 25px;
-    border: 1px solid #A7B8A1;
+    border: 1px solid #A3A598;
 }
 
 /* FAQ Accordion */
 
 details {
     background: white;
-    border: 1px solid #A7B8A1;
+    border: 1px solid #A3A598;
     margin-bottom: 12px;
     padding: 16px;
 }
@@ -245,8 +257,8 @@ summary {
 /* Footer */
 
 footer {
-    background: #35483B;
-    color: #F8F5EF;
+    background: #3D3B36;
+    color: #F6F1E7;
     padding: 30px 6%;
     display: flex;
     justify-content: space-between;
@@ -266,7 +278,11 @@ footer p {
     header {
         flex-direction: column;
         gap: 16px;
-        padding: 20px;
+        padding: 16px 20px;
+    }
+
+    .logo {
+        width: 130px;
     }
 
     nav {
