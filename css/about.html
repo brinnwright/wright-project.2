@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malloy Skincare | About</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img class="logo" src="images/logo.png" alt="Malloy Skincare">
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+        <a href="product.html#purchase">Cart</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-title">
+        <h1>About Malloy</h1>
+
+        <p>Thoughtful skincare inspired by simplicity,
+        natural beauty, and everyday confidence.</p>
+    </section>
+
+    <section class="two-column">
+        <div>
+            <h2>Our Story</h2>
+
+            <p>Malloy Skincare was created with one simple idea:
+            skincare should make you feel good in your own skin.</p>
+
+            <p>We believe that taking care of yourself shouldn't
+            be complicated. Our brand focuses on simple routines,
+            gentle products, and embracing your natural beauty.</p>
+
+            <p>At Malloy, we want skincare to feel like a moment
+            of relaxation rather than another task in your day.</p>
+        </div>
+
+        <img src="images/botanical.jpg"
+             alt="Natural botanical skincare inspiration">
+    </section>
+
+    <section class="two-column mission">
+        <img src="images/skincare.jpg"
+             alt="Skincare products in a daily routine">
+
+        <div>
+            <h2>Our Mission</h2>
+
+            <p>Our mission is to make everyday skincare simple,
+            enjoyable, and approachable.</p>
+
+            <p>We focus on thoughtful formulas, gentle hydration,
+            and products that help people feel comfortable and
+            confident in their natural skin.</p>
+
+            <p>We believe beauty begins with taking care of
+            yourself, and even the smallest daily routines
+            can make a difference.</p>
+        </div>
+    </section>
+
+    <section class="signup">
+        <h2>Join the Malloy List</h2>
+
+        <p>Be the first to hear about new products, skincare tips,
+        exclusive offers, and everything happening at Malloy.</p>
+
+        <form id="signup-form">
+
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email address" required>
+
+            <label for="skin-type">Skin Type</label>
+            <select id="skin-type" name="skin-type">
+                <option value="">Select your skin type</option>
+                <option value="dry">Dry</option>
+                <option value="oily">Oily</option>
+                <option value="combination">Combination</option>
+                <option value="normal">Normal</option>
+                <option value="sensitive">Sensitive</option>
+            </select>
+
+            <button type="submit">Join the List</button>
+
+            <p id="form-message" role="status"></p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <div>
+        <h3>Malloy Skincare</h3>
+        <p>Simple skincare. Natural confidence.</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="product.html">Product</a>
+    </nav>
+
+    <p>&copy; 2026 Malloy Skincare</p>
+</footer>
+
+</body>
+</html>
